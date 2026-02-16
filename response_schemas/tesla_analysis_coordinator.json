@@ -1,0 +1,30 @@
+{
+  "agent_name": "Tesla Analysis Coordinator",
+  "agent_id": "6992c268e9c656b13d173d93",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": true,
+  "managed_agents": ["6992c237e9c656b13d173d8f", "6992c25524b4dbaf00eee5a0"],
+  "schema": {
+    "workflow_status": "string",
+    "research_summary": "string",
+    "current_price": "string",
+    "daily_change": "string",
+    "daily_change_percent": "string",
+    "rsi_14": "string",
+    "macd": "string",
+    "sma_50": "string",
+    "sma_200": "string",
+    "bollinger_upper": "string",
+    "bollinger_lower": "string",
+    "market_sentiment": "string",
+    "recent_news": "string",
+    "support_level": "string",
+    "resistance_level": "string",
+    "email_status": "string",
+    "email_recipient": "string",
+    "delivery_timestamp": "string",
+    "error_message": "string"
+  }
+}

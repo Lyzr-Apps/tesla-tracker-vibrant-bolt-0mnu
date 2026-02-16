@@ -1,0 +1,13 @@
+{
+  "manager_agent_id": "6992c268e9c656b13d173d93",
+  "sub_agents": {
+    "stock_research_agent": "6992c237e9c656b13d173d8f",
+    "email_report_agent": "6992c25524b4dbaf00eee5a0"
+  },
+  "schedule": {
+    "schedule_id": "6992c26e399dfadeac3770f7",
+    "cron_expression": "0 13 * * *",
+    "timezone": "Asia/Kolkata",
+    "agent_id": "6992c268e9c656b13d173d93"
+  }
+}

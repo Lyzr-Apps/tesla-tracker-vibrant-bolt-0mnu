@@ -1,0 +1,16 @@
+{
+  "agent_name": "Email Report Agent",
+  "agent_id": "6992c25524b4dbaf00eee5a0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": false,
+  "schema": {
+    "email_status": "string",
+    "recipient": "string",
+    "subject": "string",
+    "report_summary": "string",
+    "delivery_timestamp": "string",
+    "error_message": "string"
+  }
+}

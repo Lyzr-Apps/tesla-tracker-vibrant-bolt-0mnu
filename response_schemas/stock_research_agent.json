@@ -1,0 +1,31 @@
+{
+  "agent_name": "Stock Research Agent",
+  "agent_id": "6992c237e9c656b13d173d8f",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": false,
+  "schema": {
+    "current_price": "string",
+    "daily_change": "string",
+    "daily_change_percent": "string",
+    "daily_high": "string",
+    "daily_low": "string",
+    "opening_price": "string",
+    "volume": "string",
+    "rsi_14": "string",
+    "macd": "string",
+    "sma_50": "string",
+    "sma_200": "string",
+    "bollinger_upper": "string",
+    "bollinger_lower": "string",
+    "bollinger_middle": "string",
+    "market_sentiment": "string",
+    "recent_news": "string",
+    "support_level": "string",
+    "resistance_level": "string",
+    "analyst_rating": "string",
+    "data_timestamp": "string",
+    "summary": "string"
+  }
+}
